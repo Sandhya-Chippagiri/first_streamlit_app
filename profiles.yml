@@ -1,0 +1,11 @@
+DBT_DEMO:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: ACCOUNTADMIN
+      warehouse: COMPUTE_WH
+      database: TEST_DB
+      schema: DBT_DEMO
+    
+    
